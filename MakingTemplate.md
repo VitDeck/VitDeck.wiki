@@ -26,7 +26,7 @@ Assets
 テンプレート構成に空フォルダーを含める場合、そのままではunitypackageにエクスポートできないため次の方法でダミーアセットを作成してフォルダに含めてください。ダミーアセットはテンプレートのコピー時にコピーされません。
 
 1. 空フォルダにしたいフォルダをProjectビューで選択する。
-2. フォルダ内で右クリックし、`Create>VitDeck>Dummy asset`を選択
+2. フォルダ内で右クリックし、`Create>VitDeck>Dummy asset`を選択する。
 3. フォルダ内にDummy.assetが作成されたことを確認する。
 
 ![Dummy asset](https://user-images.githubusercontent.com/46106857/57583247-851df800-7509-11e9-8687-7d62493e2d3f.png)
