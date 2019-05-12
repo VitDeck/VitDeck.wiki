@@ -32,5 +32,6 @@ Assets
 ![Dummy asset](https://user-images.githubusercontent.com/46106857/57583247-851df800-7509-11e9-8687-7d62493e2d3f.png)
 ## 誤操作防止ラベル
 `Templates`フォルダ以下のファイルを変更されたくない場合、アセットに`VitDeck.ReadOnly`ラベルを付けることで保護機能が有効になります。
+このラベルはコピー時に削除されます。
 
 ![ReadOnly label](https://user-images.githubusercontent.com/46106857/57583183-ff01b180-7508-11e9-8c03-bdfdaf99a0dd.png)
