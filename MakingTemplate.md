@@ -2,7 +2,35 @@
 以下の仕様に従って作成することで独自のテンプレートを追加することができます。
 
 ## テンプレートフォルダ構成
+```
+Assets
+└─VitDeck
+   └─Templates
+     └─Sample_template
+       ├─SharedAssets
+       └─TemplateAssets
+           └─RootBaseFolder
+```
+| フォルダ名| 説明 |
+----|---- 
+| Templates|テンプレートを格納するフォルダ |
+| Sample_template| テンプレートのルートフォルダ。名前は任意。複数のルートフォルダを追加することができる。|
+| SharedAssets| テンプレートで使用されるが、コピー後の全てのシーンから共通で使用したいアセットを格納する |
+| TemplateAssets| これより下のアセットがコピーされる。 |
+|RootBaseFolder | コピーされるルートフォルダ。名前は任意。複数フォルダがある場合は全てコピーされる。 |
 
 ## テンプレート情報ファイル
+作成中。
 
-## 注意点
+## 空フォルダをテンプレートに含める
+テンプレート構成に空フォルダーを含める場合、そのままではunitypackageにエクスポートできないため次の方法でダミーアセットを作成してフォルダに含めてください。ダミーアセットはテンプレートのコピー時にコピーされません。
+
+1. 空フォルダにしたいフォルダをProjectビューで選択する。
+2. フォルダ内で右クリックし、`Create>VitDeck>Dummy asset`を選択
+3. フォルダ内にDummy.assetが作成されたことを確認する。
+
+![Dummy asset](https://user-images.githubusercontent.com/46106857/57583247-851df800-7509-11e9-8687-7d62493e2d3f.png)
+## 誤操作防止ラベル
+`Templates`フォルダ以下のファイルを変更されたくない場合、アセットに`VitDeck.ReadOnly`ラベルを付けることで保護機能が有効になります。
+
+![ReadOnly label](https://user-images.githubusercontent.com/46106857/57583183-ff01b180-7508-11e9-8c03-bdfdaf99a0dd.png)
