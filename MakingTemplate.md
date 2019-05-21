@@ -50,3 +50,7 @@ Assets
 （編集の抑止機能は検討中）
 
 ![ReadOnly label](https://user-images.githubusercontent.com/46106857/57583183-ff01b180-7508-11e9-8c03-bdfdaf99a0dd.png)
+
+## 注意点
+- コピー時にテンプレート内アセットのguid参照が修正されるのはForceTextで保存したアセットのみです。
+バイナリ形式のアセットが持つ参照は置換されません。
