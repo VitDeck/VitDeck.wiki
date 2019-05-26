@@ -6,14 +6,14 @@
 Assets
 └─VitDeck
    └─Templates
-     └─Sample_template
-       ├─SharedAssets
-       └─TemplateAssets
+     └─Sample_template (テンプレートのルートフォルダ)
+       ├─SharedAssets (共有アセットを格納するフォルダ)
+       └─TemplateAssets (コピーされるアセットを格納するフォルダ)
            └─RootBaseFolder
 ```
 | フォルダ名| 説明 |
 ----|---- 
-| Templates|テンプレートを格納するフォルダ |
+| Templates|自作したテンプレートを格納するフォルダ |
 | Sample_template| テンプレートのルートフォルダ。名前は任意。複数のルートフォルダを追加することができる。|
 | SharedAssets| テンプレートで使用されるが、コピー後の全てのシーンから共通で使用したいアセットを格納する |
 | TemplateAssets| これより下のアセットが`Assets/`下にコピーされる。 |
