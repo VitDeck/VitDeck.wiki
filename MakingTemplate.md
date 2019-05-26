@@ -23,6 +23,8 @@ Assets
 テンプレートの名前や製作者等の情報を設定するテンプレート情報ファイル`Property.asset`をテンプレートのルートフォルダ内に作成してください。フォルダ内で右クリックし、`Create>VitDeck>Template Property`を選択することで作成でき、インスペクタで情報を編集できます
 。
 
+![Template Property](https://user-images.githubusercontent.com/46106857/58380607-05eef080-7fee-11e9-95c0-9be484729c5f.png)
+
 | 設定項目| 説明 |
 ----|---- 
 | Template Name|テンプレート名 |
