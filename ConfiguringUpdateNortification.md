@@ -11,6 +11,12 @@
 }
 ```
 
+| 変数名 | 説明 |
+----|---- 
+| version | `VitDeck.cs`に記載されるバージョン番号。 |
+| package_name | ダウンロードするunitypackageのファイル名 |
+| download_url | unitypackageのダウンロード先 |
+
 ## 更新情報URLの設定
 [VitDeck/Assets/VitDeck/Main/JsonReleaseInfo.cs](https://github.com/vkettools/VitDeck/blob/2bac2e401e7a200804d1b8804f48525499fa600c/VitDeck/Assets/VitDeck/Main/JsonReleaseInfo.cs#L14)の`releaseUrl`にJSON取得先のURLを設定してください。
 ```csharp
