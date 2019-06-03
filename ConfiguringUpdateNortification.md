@@ -18,7 +18,7 @@
 | download_url | unitypackageのダウンロード先 |
 
 ## 更新情報URLの設定
-[VitDeck/Assets/VitDeck/Main/JsonReleaseInfo.cs](https://github.com/vkettools/VitDeck/blob/2bac2e401e7a200804d1b8804f48525499fa600c/VitDeck/Assets/VitDeck/Main/JsonReleaseInfo.cs#L14)の`releaseUrl`にJSON取得先のURLを設定してください。
+[VitDeck/Assets/VitDeck/Main/JsonReleaseInfo.cs](https://github.com/vkettools/VitDeck/blob/2bac2e401e7a200804d1b8804f48525499fa600c/VitDeck/Assets/VitDeck/Main/JsonReleaseInfo.cs#L14)の`releaseUrl`にJSONファイル取得先のURLを設定してください。
 ```csharp
     /// <summary>
     /// 指定したURLからJSON形式のリリース情報を取得するクラス。
