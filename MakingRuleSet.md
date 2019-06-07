@@ -3,7 +3,8 @@ VitDeckでは検証したいルールとその設定をルールセットと呼�
 
 ## ルールセットの構成
 独自のルールセットをBaseRuleSetクラスを継承して作成し、`Assets/VitDeck/Validator/？？`内に配置してください。
-サンプル
+
+[サンプル]
 ```csharp
 namespace VitDeck.Validator.？？
 {
@@ -23,7 +24,7 @@ namespace VitDeck.Validator.？？
     }
 }
 ```
-継承したクラスで以下を定義してください。
+作成したクラス内で以下を定義してください。
 - ルールセットの名前を返す`RuleSetName`
 - 各ルールを表す`IRule`フィールド
   - フィールドに検証ルールであることを表す[Validation]を付与して下さい。
