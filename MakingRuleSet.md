@@ -72,7 +72,7 @@ BaseRule内で定義された以下のメソッドを使用できます。（作
 - void AddIssue(Issue issue)
   - 発見された問題を結果に追加します。
   - Issueオブジェクトは対象オブジェクト、メッセージレベル、メッセージ本文、[解決策メッセージ]、[ヘルプページへのリンク]を設定して生成します。
-  - IssueのメッセージレベルはError,Warning,infoから設定してください。
+  - Issueのメッセージレベルは`Error`,`Warning`,`info`から設定してください。
 - void AddResultLog(string logText)
   - 検証中の問題に紐づかないログを結果に追加します。
 ### 検証用例外
