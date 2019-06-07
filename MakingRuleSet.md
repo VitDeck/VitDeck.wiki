@@ -31,8 +31,47 @@ namespace VitDeck.Validator.？？
   - デフォルトではルールの実行順序は不定です。
   - 事前チェックなどで順序を指定したい場合Validation属性の`order`値を指定することができます。デフォルトは0で値が小さいほど先に実行されます。
 
-## 汎用ルールによる拡張
+## 汎用ルールによるルール定義
 作成中。
 
-## 独自ルールによる拡張
-作成中。
+## 独自拡張ルールによるルール定義
+独自のルールをBaseRuleクラスを継承して作成し、`Assets/VitDeck/Validator/？？`内に配置してください。
+
+[サンプル]
+```csharp
+namespace VitDeck.Validator
+{
+    /// <summary>
+    /// サンプルルール
+    /// </summary>
+    public class SampleRule : BaseRule
+    {
+        private string customSetting;
+        public SampleRule(string name, string custom = "デフォルト設定値") : base(name)
+        {
+            this.customSetting = custom;
+        }
+
+        protected override void Logic(string baseFolder)
+        {
+            //前提チェック等検証の続行が不可能な場合
+            if (string.IsNullOrEmpty(baseFolder))
+                throw new FatalValidationErrorException("ベースフォルダが指定されていません。");
+            //チェック結果を設定
+            AddIssue(new Issue(null, IssueLevel.Info, "これはサンプルルールの検証結果です。"));
+            AddIssue(new Issue(null, IssueLevel.Info, "これはサンプルルールの解決策付き検証結果（情報）です。", "解決策テキスト", "https://github.com/vkettools/VitDeck/issues/57"));
+            AddResultLog("Ruleのissueに紐付かないログです。customSetting：" + customSetting);
+        }
+    }
+}
+```
+作成したクラスに`protected override void Logic(string baseFolder)`を定義して検証ロジックを実装してください。
+### 検証用メソッド
+BaseRule内で定義された以下のメソッドを使用できます。（作成中）
+- void AddIssue(Issue issue)
+  - 発見された問題を結果に追加します。
+  - Issueオブジェクトは対象オブジェクト、メッセージ、[解決策メッセージ]、[ヘルプページへのリンク]を設定して生成します。
+- void AddResultLog(string logText)
+  - 検証中の問題に紐づかないログを結果に追加します。
+### 検証用例外
+`FatalValidationErrorException`をthrowすることで検証を中断することができます。事前条件のチェックなどで使用できます。
