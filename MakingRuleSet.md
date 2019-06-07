@@ -36,7 +36,7 @@ namespace VitDeck.Validator.？？
 （作成中）
 
 ## 独自拡張ルールによるルール定義
-独自のルールをBaseRuleクラスを継承して作成し、`Assets/VitDeck/Validator/？？`内に配置してください。
+独自のルールを追加する場合はBaseRuleクラスを継承したクラスを作成し、`Assets/VitDeck/Validator/？？`内に配置してください。
 
 [サンプル]
 ```csharp
