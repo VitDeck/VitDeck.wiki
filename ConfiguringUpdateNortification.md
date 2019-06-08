@@ -16,7 +16,7 @@
 
 | 変数名 | 説明 |
 ----|---- 
-| version | `VitDeck.cs`に記載されるバージョン番号。 |
+| version | `Config/ProductInfo.asset`に記載されるバージョン番号。 |
 | package_name | ダウンロードするunitypackageのファイル名 |
 | download_url | unitypackageのダウンロード先 |
 
