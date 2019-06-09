@@ -33,10 +33,15 @@ namespace VitDeck.Validator
 
 ## 汎用ルールによるルール定義
 以下のルールが汎用ルールとして定義されています。
-（作成中）
+(随時追記)
+
+ID | クラス名 | ルール
+-- | -- | --
+U01 | UnityVersionRule | 指定のUnityバージョンで動作しているか検証
+
 
 ## 独自拡張ルールによるルール定義
-独自のルールを追加する場合はBaseRuleクラスを継承したクラスを作成し、`Assets/VitDeck/Validator/？？`内に配置してください。
+独自のルールを追加する場合はBaseRuleクラスを継承したクラスを作成し、`Assets/VitDeck/Validator/Rules`内に配置してください。
 
 [サンプル]
 ```csharp
@@ -68,7 +73,7 @@ namespace VitDeck.Validator
 ```
 作成したクラスに`protected override void Logic(string baseFolder)`を定義して検証ロジックを実装してください。
 ### 検証用メソッド
-BaseRule内で定義された以下のメソッドを使用できます。（作成中）
+BaseRule内で定義された以下のメソッドを使用できます。（随時追記）
 - void AddIssue(Issue issue)
   - 発見された問題を結果に追加します。
   - Issueオブジェクトは対象オブジェクト、メッセージレベル、メッセージ本文、[解決策メッセージ]、[ヘルプページへのリンク]を設定して生成します。
