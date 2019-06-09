@@ -20,7 +20,7 @@ namespace VitDeck.Validator
         [Validation(order = -1)]
         public IRule rule1 = new SampleRule("ルール１");
         [Validation]
-        public IRule rule2 = new SampleRule2("ルール２", "カスタム設定値２");
+        public IRule rule2 = new UnityVersionRule("Unityバージョンルール", "2017.4.15f1");
     }
 }
 ```
