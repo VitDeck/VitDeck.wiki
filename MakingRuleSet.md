@@ -71,7 +71,11 @@ namespace VitDeck.Validator
     }
 }
 ```
-作成したクラスに`protected override void Logic(string baseFolder)`を定義して検証ロジックを実装してください。
+作成したクラスに`protected override void Logic(ValidationTarget target)`を定義して検証ロジックを実装してください。
+### 検証対象オブジェクト
+引数の`ValidationTarget`には検証対象の情報が格納されています。
+（随時追記）
+
 ### 検証用メソッド
 BaseRule内で定義された以下のメソッドを使用できます。（随時追記）
 - void AddIssue(Issue issue)
