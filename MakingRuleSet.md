@@ -58,15 +58,15 @@ namespace VitDeck.Validator
             this.customSetting = custom;
         }
 
-        protected override void Logic(string baseFolder)
+        protected override void Logic(ValidationTarget target)
         {
-            //前提チェック等検証の続行が不可能な場合
-            if (string.IsNullOrEmpty(baseFolder))
+            //前提チェック
+            if (string.IsNullOrEmpty(target.GetBaseFolderPath()))
                 throw new FatalValidationErrorException("ベースフォルダが指定されていません。");
             //チェック結果を設定
-            AddIssue(new Issue(null, IssueLevel.Info, "これはサンプルルールの検証結果です。"));
+            var baseFolder = AssetDatabase.LoadAssetAtPath<DefaultAsset>(target.GetBaseFolderPath());
+            AddIssue(new Issue(baseFolder, IssueLevel.Info, "これはtargetを設定したサンプルルールの検証結果です。target:" + baseFolder.name));
             AddIssue(new Issue(null, IssueLevel.Info, "これはサンプルルールの解決策付き検証結果（情報）です。", "解決策テキスト", "https://github.com/vkettools/VitDeck/issues/57"));
-            AddResultLog("Ruleのissueに紐付かないログです。customSetting：" + customSetting);
         }
     }
 }
