@@ -6,7 +6,7 @@ VitDeckでは検証したいルールとその設定をルールセットと呼�
 
 [サンプル]
 ```csharp
-namespace VitDeck.Validator.？？
+namespace VitDeck.Validator
 {
     /// <summary>
     /// サンプルルールセット
@@ -40,7 +40,7 @@ namespace VitDeck.Validator.？？
 
 [サンプル]
 ```csharp
-namespace VitDeck.Validator.？？
+namespace VitDeck.Validator
 {
     /// <summary>
     /// サンプルルール
