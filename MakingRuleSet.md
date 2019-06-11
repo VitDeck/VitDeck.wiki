@@ -37,7 +37,7 @@ namespace VitDeck.Validator
 
 ID | クラス名 | ルール
 -- | -- | --
-U01 | UnityVersionRule | 指定のUnityバージョンで動作しているか検証
+U01 | [UnityVersionRule](https://github.com/vkettools/VitDeck/issues/66) | 指定のUnityバージョンで動作しているか検証
 
 
 ## 独自拡張ルールによるルール定義
