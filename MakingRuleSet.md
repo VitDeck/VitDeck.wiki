@@ -95,17 +95,27 @@ namespace VitDeck.Validator
 ```
 作成したクラスに`protected override void Logic(ValidationTarget target)`を定義して検証ロジックを実装してください。
 ### 検証対象オブジェクト
-引数の`ValidationTarget`には検証対象の情報が格納されています。
-（随時追記）
+引数の`ValidationTarget`には検証対象の情報が格納されています。取得用の以下のメソッドがあります。
+
+ メソッド名 | 取得対象 |
+ -- | --
+ GetBaseFolderPath() | ベースフォルダパスを取得する 
+ GetAllAssetGuids() | 検証対象の全てのアセットのGUIDを取得する 
+ GetAllAssetPaths() | 検証対象の全てのアセットのパスを取得する 
+ GetAllAssets() | 検証対象の全てのアセットのオブジェクトを取得する 
+ GetScenes()| 検証対象のシーンファイルを取得する 
+ GetRootObjects()| 検証対象の全てのルートオブジェクトを取得する 
+ GetAllObjects() | ルートオブジェクト以下の全てのGameObjectを取得する
 
 ### 検証用メソッド
-BaseRule内で定義された以下のメソッドを使用できます。（随時追記）
+BaseRule内で定義された以下のメソッドを使用できます。
 - void AddIssue(Issue issue)
   - 発見された問題を結果に追加します。
   - Issueオブジェクトは対象オブジェクト、メッセージレベル、メッセージ本文、[解決策メッセージ]、[ヘルプページへのリンク]を設定して生成します。
   - Issueのメッセージレベルは`Error`,`Warning`,`info`から設定してください。
 - void AddResultLog(string logText)
   - 検証中の問題に紐づかないログを結果に追加します。
+
 ### 検証用例外
 `FatalValidationErrorException`をthrowすることで検証を中断することができます。事前条件のチェックなどで使用できます。
 引き続きほかのルールの検証を継続させたい場合は`return`を使用し、例外は使用しないでください。
