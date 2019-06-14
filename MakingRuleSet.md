@@ -13,14 +13,35 @@ namespace VitDeck.Validator
     /// </summary>
     public class SampleRuleSet : BaseRuleSet
     {
+        /// <summary>
+        /// GUIに表示されるルール名
+        /// </summary>
         public override string RuleSetName
         {
             get { return "サンプルルールセット"; }
         }
+        /// <summary>
+        /// 検証対象検索オブジェクトを返す。
+        /// `ValidationTargetFinder`によるデフォルトの検索対象でよい場合はオーバーライド不要
+        /// </summary>
+        public override IValidationTargetFinder TargetFinder
+        {
+            get
+            {
+                return new SpecialValidationTargetFinder();
+            }
+        }
+        /// <summary>
+        /// 検証ルール
+        /// [Validation]をつけIRuleフィールドを追加する。
+        /// orderを指定した場合は値が小さいほど先に実行される。（デフォルトは0）
+        /// </summary>
         [Validation(order = -1)]
         public IRule rule1 = new SampleRule("ルール１");
         [Validation]
-        public IRule rule2 = new UnityVersionRule("Unityバージョンルール", "2017.4.15f1");
+        public IRule rule2 = new SampleRule("ルール２", "カスタム設定値２");
+        [Validation]
+        public IRule unityVersionRule = new UnityVersionRule("Unityバージョンルール", "2017.4.15f1");
     }
 }
 ```
