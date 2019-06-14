@@ -54,7 +54,7 @@ namespace VitDeck.Validator
   - 事前チェックなどで順序を指定したい場合Validation属性の`order`値を指定することができます。デフォルトは0で値が小さいほど先に実行されます。
 
 ## 汎用ルールによるルール定義
-以下のルールが汎用ルールとして定義されています。
+以下のルールが汎用ルールとして定義されています。必要なルールをルールセットに追加してください。
 (随時追記)
 
 ID | クラス名 | ルール
@@ -109,11 +109,11 @@ namespace VitDeck.Validator
 
 ### 検証用メソッド
 BaseRule内で定義された以下のメソッドを使用できます。
-- void AddIssue(Issue issue)
+- `void AddIssue(Issue issue)`
   - 発見された問題を結果に追加します。
   - Issueオブジェクトは対象オブジェクト、メッセージレベル、メッセージ本文、[解決策メッセージ]、[ヘルプページへのリンク]を設定して生成します。
   - Issueのメッセージレベルは`Error`,`Warning`,`info`から設定してください。
-- void AddResultLog(string logText)
+- `void AddResultLog(string logText)`
   - 検証中の問題に紐づかないログを結果に追加します。
 
 ### 検証用例外
