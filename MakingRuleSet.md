@@ -65,6 +65,7 @@ namespace VitDeck.Validator
 ID | クラス名 | ルール
 -- | -- | --
 U01 | [UnityVersionRule](https://github.com/vkettools/VitDeck/issues/66) | 指定のUnityバージョンで動作しているか検証
+A01 | [AssetNamingRule](https://github.com/vkettools/VitDeck/issues/67) | アセット名の使用禁止文字の検出
 A02 | [AssetGuidBlacklistRule](https://github.com/vkettools/VitDeck/issues/68) | 特定のGUIDを持つアセットの検出
 A03 | [AssetPathLengthRule](https://github.com/vkettools/VitDeck/issues/69) | アセットの長すぎるパスの検出
 A04 | [AssetExtentionBlacklistRule](https://github.com/vkettools/VitDeck/issues/70) | 特定の拡張子を持つアセットの検出
