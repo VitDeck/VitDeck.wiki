@@ -62,6 +62,7 @@ ID | クラス名 | ルール
 U01 | [UnityVersionRule](https://github.com/vkettools/VitDeck/issues/66) | 指定のUnityバージョンで動作しているか検証
 A02 | [AssetGuidBlacklistRule](https://github.com/vkettools/VitDeck/issues/68) | 特定のGUIDを持つアセットの検出
 A03 | [AssetPathLengthRule](https://github.com/vkettools/VitDeck/issues/69) | アセットの長すぎるパスの検出
+A04 | [AssetExtentionBlacklistRule](https://github.com/vkettools/VitDeck/issues/70) | 特定の拡張子を持つアセットの検出
 
 ## 独自拡張ルールによるルール定義
 独自のルールを追加する場合はBaseRuleクラスを継承したクラスを作成し、`Assets/VitDeck/Validator/Rules`内に配置してください。
