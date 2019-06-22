@@ -70,6 +70,9 @@ A02 | [AssetGuidBlacklistRule](https://github.com/vkettools/VitDeck/issues/68) |
 A03 | [AssetPathLengthRule](https://github.com/vkettools/VitDeck/issues/69) | アセットの長すぎるパスの検出
 A04 | [AssetExtentionBlacklistRule](https://github.com/vkettools/VitDeck/issues/70) | 特定の拡張子を持つアセットの検出
 B01 | [BoothBoundsRule](https://github.com/vkettools/VitDeck/issues/71) | ブースがBounds内に収まっているかの検証
+B02 | [ComponentWhitelistRule](https://github.com/vkettools/VitDeck/issues/72) | コンポーネントのホワイトリスト検証
+B03 | [ComponentBlacklistRule](https://github.com/vkettools/VitDeck/issues/73) | コンポーネントのブラックリスト検証
+
 ## 独自拡張ルールによるルール定義
 独自のルールを追加する場合はBaseRuleクラスを継承したクラスを作成し、`Assets/VitDeck/Validator/Rules`内に配置してください。
 
