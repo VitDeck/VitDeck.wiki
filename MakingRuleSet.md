@@ -41,6 +41,8 @@ namespace VitDeck.Validator
         [Validation]
         public IRule unityVersionRule = new UnityVersionRule("[U01]Unityバージョンルール", "2017.4.28f1");
         [Validation]
+        public IRule assetNamingRule = new AssetNamingRule("[A01]アセット名ルール(半角英数,`_`,`-`,`.`のみ)", @"[a-zA-Z0-9 _\.\-]+");
+        [Validation]
         public IRule assetGuidBlacklistRule = new AssetGuidBlacklistRule("[A02]特定のGUIDを持つアセットの検出ルール",
             new string[] { "740112f6e77ca914d9c26eef5d68accd", "ae68339621fb41b4f9905188526120ea" });
         [Validation]
