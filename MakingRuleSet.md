@@ -63,6 +63,8 @@ namespace VitDeck.Validator
         public IRule componentBlacklistRule = new ComponentBlacklistRule("[B03]コンポーネントブラックリストルール",
                             new ComponentReference[] { new ComponentReference("AudioListerner", new string[] { "UnityEngine.AudioListener" }, ValidationLevel.DISALLOW),
                                                        new ComponentReference("Animator", new string[] { "UnityEngine.Animator" }, ValidationLevel.NEGOTIABLE)});
+        [Validation]
+        public IRule missingReferenceRule = new MissingReferenceRule("[B06]missing参照ルール");
 ```
 作成したクラス内で以下を定義してください。
 - ルールセットの名前を返す`RuleSetName`
@@ -86,6 +88,7 @@ A04 | [AssetExtentionBlacklistRule](https://github.com/vkettools/VitDeck/issues/
 B01 | [BoothBoundsRule](https://github.com/vkettools/VitDeck/issues/71) | ブースがBounds内に収まっているかの検証
 B02 | [ComponentWhitelistRule](https://github.com/vkettools/VitDeck/issues/72) | コンポーネントのホワイトリスト検証
 B03 | [ComponentBlacklistRule](https://github.com/vkettools/VitDeck/issues/73) | コンポーネントのブラックリスト検証
+B06 | [MissingRule](https://github.com/vkettools/VitDeck/issues/76) | missingになっている参照の検出
 
 ## 独自拡張ルールによるルール定義
 独自のルールを追加する場合はBaseRuleクラスを継承したクラスを作成し、`Assets/VitDeck/Validator/Rules`内に配置してください。
