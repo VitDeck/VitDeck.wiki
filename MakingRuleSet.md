@@ -66,6 +66,8 @@ namespace VitDeck.Validator
         [Validation]
         public IRule errorShaderRule = new ErrorShaderRule("[B04]エラーシェーダールール");
         [Validation]
+        public IRule noneMeshRule = new NoneMeshRule("[B05]None meshルール");
+        [Validation]
         public IRule missingReferenceRule = new MissingReferenceRule("[B06]missing参照ルール");
 ```
 作成したクラス内で以下を定義してください。
@@ -91,6 +93,7 @@ B01 | [BoothBoundsRule](https://github.com/vkettools/VitDeck/issues/71) | ブー
 B02 | [ComponentWhitelistRule](https://github.com/vkettools/VitDeck/issues/72) | コンポーネントのホワイトリスト検証
 B03 | [ComponentBlacklistRule](https://github.com/vkettools/VitDeck/issues/73) | コンポーネントのブラックリスト検証
 B04 | [ErrorShaderRule](https://github.com/vkettools/VitDeck/issues/74) | エラーシェーダーの検出
+B05 | [NoneMeshRule](https://github.com/vkettools/VitDeck/issues/75) | Noneになっているメッシュの検出
 B06 | [MissingRule](https://github.com/vkettools/VitDeck/issues/76) | missingになっている参照の検出
 
 ## 独自拡張ルールによるルール定義
