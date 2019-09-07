@@ -84,17 +84,17 @@ namespace VitDeck.Validator
 
 ID | クラス名 | ルール
 -- | -- | --
-U01 | [UnityVersionRule](https://github.com/vkettools/VitDeck/issues/66) | 指定のUnityバージョンで動作しているか検証
-A01 | [AssetNamingRule](https://github.com/vkettools/VitDeck/issues/67) | アセット名の使用禁止文字の検出
-A02 | [AssetGuidBlacklistRule](https://github.com/vkettools/VitDeck/issues/68) | 特定のGUIDを持つアセットの検出
-A03 | [AssetPathLengthRule](https://github.com/vkettools/VitDeck/issues/69) | アセットの長すぎるパスの検出
-A04 | [AssetExtentionBlacklistRule](https://github.com/vkettools/VitDeck/issues/70) | 特定の拡張子を持つアセットの検出
-B01 | [BoothBoundsRule](https://github.com/vkettools/VitDeck/issues/71) | ブースがBounds内に収まっているかの検証
-B02 | [ComponentWhitelistRule](https://github.com/vkettools/VitDeck/issues/72) | コンポーネントのホワイトリスト検証
-B03 | [ComponentBlacklistRule](https://github.com/vkettools/VitDeck/issues/73) | コンポーネントのブラックリスト検証
-B04 | [ErrorShaderRule](https://github.com/vkettools/VitDeck/issues/74) | エラーシェーダーの検出
-B05 | [NoneMeshRule](https://github.com/vkettools/VitDeck/issues/75) | Noneになっているメッシュの検出
-B06 | [MissingRule](https://github.com/vkettools/VitDeck/issues/76) | missingになっている参照の検出
+U01 | [UnityVersionRule](https://github.com/vitdeck/VitDeck/issues/66) | 指定のUnityバージョンで動作しているか検証
+A01 | [AssetNamingRule](https://github.com/vitdeck/VitDeck/issues/67) | アセット名の使用禁止文字の検出
+A02 | [AssetGuidBlacklistRule](https://github.com/vitdeck/VitDeck/issues/68) | 特定のGUIDを持つアセットの検出
+A03 | [AssetPathLengthRule](https://github.com/vitdeck/VitDeck/issues/69) | アセットの長すぎるパスの検出
+A04 | [AssetExtentionBlacklistRule](https://github.com/vitdeck/VitDeck/issues/70) | 特定の拡張子を持つアセットの検出
+B01 | [BoothBoundsRule](https://github.com/vitdeck/VitDeck/issues/71) | ブースがBounds内に収まっているかの検証
+B02 | [ComponentWhitelistRule](https://github.com/vitdeck/VitDeck/issues/72) | コンポーネントのホワイトリスト検証
+B03 | [ComponentBlacklistRule](https://github.com/vitdeck/VitDeck/issues/73) | コンポーネントのブラックリスト検証
+B04 | [ErrorShaderRule](https://github.com/vitdeck/VitDeck/issues/74) | エラーシェーダーの検出
+B05 | [NoneMeshRule](https://github.com/vitdeck/VitDeck/issues/75) | Noneになっているメッシュの検出
+B06 | [MissingRule](https://github.com/vitdeck/VitDeck/issues/76) | missingになっている参照の検出
 
 ## 独自拡張ルールによるルール定義
 独自のルールを追加する場合はBaseRuleクラスを継承したクラスを作成し、`Assets/VitDeck/Validator/Rules`内に配置してください。
@@ -122,7 +122,7 @@ namespace VitDeck.Validator
             //チェック結果を設定
             var baseFolder = AssetDatabase.LoadAssetAtPath<DefaultAsset>(target.GetBaseFolderPath());
             AddIssue(new Issue(baseFolder, IssueLevel.Info, "これはtargetを設定したサンプルルールの検証結果です。target:" + baseFolder.name));
-            AddIssue(new Issue(null, IssueLevel.Info, "これはサンプルルールの解決策付き検証結果（情報）です。", "解決策テキスト", "https://github.com/vkettools/VitDeck/wiki"));
+            AddIssue(new Issue(null, IssueLevel.Info, "これはサンプルルールの解決策付き検証結果（情報）です。", "解決策テキスト", "https://github.com/vitdeck/VitDeck/wiki"));
         }
     }
 }
