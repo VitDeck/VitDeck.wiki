@@ -10,7 +10,7 @@
 {
   "version": "1.0.0",
   "package_name": "VitDeck-1.0.0.unitypackage",
-  "download_url": "https://github.com/vkettools/VitDeckTest/releases/download/1.0.0/VitDeck-1.0.0.unitypackage"
+  "download_url": "https://github.com/vitdeck/VitDeckTest/releases/download/1.0.0/VitDeck-1.0.0.unitypackage"
 }
 ```
 
@@ -21,12 +21,12 @@
 | download_url | unitypackageのダウンロード先 |
 
 ## 更新情報URLの設定
-配布するツール内の[VitDeck/Assets/VitDeck/Main/JsonReleaseInfo.cs](https://github.com/vkettools/VitDeck/blob/2bac2e401e7a200804d1b8804f48525499fa600c/VitDeck/Assets/VitDeck/Main/JsonReleaseInfo.cs#L14)の`releaseUrl`にJSONファイル取得先のURLを設定してください。
+配布するツール内の[VitDeck/Assets/VitDeck/Main/JsonReleaseInfo.cs](https://github.com/vitdeck/VitDeck/blob/2bac2e401e7a200804d1b8804f48525499fa600c/VitDeck/Assets/VitDeck/Main/JsonReleaseInfo.cs#L14)の`releaseUrl`にJSONファイル取得先のURLを設定してください。
 ```csharp
     /// <summary>
     /// 指定したURLからJSON形式のリリース情報を取得するクラス。
     /// <summary>
     public static class JsonReleaseInfo
     {
-        private static string releaseUrl = "https://vkettools.github.io/VitDeckTest/releases/latest.json";
+        private static string releaseUrl = "https://vitdeck.github.io/VitDeckTest/releases/latest.json";
 ```
